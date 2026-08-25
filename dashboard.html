@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Server Stats</title>
+<style>
+  body {
+    background: #0b0b0b;
+    color: #eaeaea;
+    font-family: -apple-system, Segoe UI, Arial, sans-serif;
+    margin: 0;
+    padding: 24px 16px;
+  }
+  h1 {
+    font-size: 20px;
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+  }
+  .stat {
+    background: #151515;
+    border: 1px solid #2ecc71;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 14px 0;
+  }
+  .label {
+    font-size: 14px;
+    color: #9a9a9a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .value {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2ecc71;
+    margin-top: 4px;
+  }
+  .status {
+    text-align: center;
+    margin-top: 10px;
+    color: #2ecc71;
+    font-size: 14px;
+  }
+  .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #2ecc71;
+    border-radius: 50%;
+    margin-right: 6px;
+  }
+</style>
+</head>
+<body>
+  <h1>SERVER STATUS</h1>
+
+  <div class="stat">
+    <div class="label">CPU Usage</div>
+    <div class="value">37%</div>
+  </div>
+
+  <div class="stat">
+    <div class="label">Storage Used</div>
+    <div class="value">412 GB / 1 TB</div>
+  </div>
+
+  <div class="stat">
+    <div class="label">Internet Speed</div>
+    <div class="value">94 Mbps ↓ / 18 Mbps ↑</div>
+  </div>
+
+  <div class="status"><span class="dot"></span>ONLINE (placeholder data)</div>
+</body>
+</html>
